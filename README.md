@@ -8,7 +8,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/📍_Lviv,_Ukraine-1f2937?style=for-the-badge" alt="Lviv, Ukraine" />
-  <img src="https://img.shields.io/badge/Open_to_work-Junior_Full_Stack-2CB67D?style=for-the-badge" alt="Open to work" />
+  <img src="https://img.shields.io/badge/Open_to_work-2CB67D?style=for-the-badge" alt="Open to work" />
 </p>
 
 </div>
@@ -22,7 +22,6 @@ const natalia = {
   experience: ["SoftServe — 6-month internship"],
   focus: ["clean REST APIs", "responsive UI", "testing", "system design"],
   bonus: ["AI features with LLM APIs", "workflow automation with n8n"],
-  lookingFor: "Junior Full Stack role · remote or Lviv",
 };
 ```
 
