@@ -1,36 +1,83 @@
-## Hi, I'm Natalia 👋
+<div align="center">
 
-**Full Stack Developer** working mainly with TypeScript, from the database to the user interface.
-Third-year Software Engineering student at Ivan Franko National University of Lviv, 6-month internship at SoftServe.
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=Natalia%20Kobryn&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer&descSize=20&descAlignY=56&animation=fadeIn" width="100%" alt="Natalia Kobryn — Full Stack Developer" />
 
-- 🔨 Currently building **[Slotly](https://github.com/NKobryn/slotly)**, an online booking app for independent professionals (Next.js + NestJS + PostgreSQL)
-- 🤖 Bonus: I add AI features to apps (OpenAI API) and build workflow automations with n8n
-- 🌱 Growing in system design, backend architecture and testing
-- 📍 Lviv, Ukraine · open to Junior Full Stack roles, remote or in Lviv
+<a href="https://github.com/NKobryn">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=560&lines=TypeScript+from+database+to+UI;React+%C2%B7+Next.js+%C2%B7+NestJS+%C2%B7+PostgreSQL;Software+Engineering+student+%40+LNU;AI+features+%26+automation+as+a+bonus" alt="Typing intro" />
+</a>
 
-### Tech stack
+<p>
+  <img src="https://img.shields.io/badge/📍_Lviv,_Ukraine-1f2937?style=for-the-badge" alt="Lviv, Ukraine" />
+  <img src="https://img.shields.io/badge/Open_to_work-Junior_Full_Stack-2CB67D?style=for-the-badge" alt="Open to work" />
+</p>
 
-**Frontend**
+</div>
 
-[![Frontend](https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css)](#tech-stack)
+### 👩‍💻 About me
 
-**Backend & databases**
+```ts
+const natalia = {
+  role: "Full Stack Developer",
+  education: "Software Engineering, Ivan Franko National University of Lviv (3rd year)",
+  experience: ["SoftServe — 6-month internship"],
+  focus: ["clean REST APIs", "responsive UI", "testing", "system design"],
+  bonus: ["AI features with LLM APIs", "workflow automation with n8n"],
+  lookingFor: "Junior Full Stack role · remote or Lviv",
+};
+```
 
-[![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,prisma,mongodb,redis,py,fastapi)](#tech-stack)
+### 🛠️ Tech stack
 
-**DevOps & testing**
+<table>
+  <tr>
+    <td align="center" width="140"><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind,html,css&perline=7" alt="TypeScript, JavaScript, React, Next.js, Tailwind CSS, HTML, CSS" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,graphql,py,fastapi&perline=7" alt="Node.js, NestJS, Express, GraphQL, Python, FastAPI" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=postgres,prisma,mongodb,redis,sqlite&perline=7" alt="PostgreSQL, Prisma, MongoDB, Redis, SQLite" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>DevOps</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,githubactions,vercel,linux,git,github&perline=7" alt="Docker, GitHub Actions, Vercel, Linux, Git, GitHub" /></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Testing & tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=jest,vitest,postman,vscode&perline=7" alt="Jest, Vitest, Postman, VS Code" /></td>
+  </tr>
+</table>
 
-[![DevOps](https://skillicons.dev/icons?i=docker,githubactions,vercel,linux,git,jest,vitest)](#tech-stack)
+<p>
+  <img src="https://img.shields.io/badge/TanStack_Query-FF4154?style=flat-square&logo=reactquery&logoColor=white" alt="TanStack Query" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=flat-square" alt="Zustand" />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux Toolkit" />
+  <img src="https://img.shields.io/badge/React_Hook_Form-EC5990?style=flat-square&logo=reacthookform&logoColor=white" alt="React Hook Form" />
+  <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white" alt="Zod" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" />
+  <img src="https://img.shields.io/badge/Drizzle-C5F74F?style=flat-square&logo=drizzle&logoColor=black" alt="Drizzle" />
+  <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" />
+</p>
 
-Also: TanStack Query, Zustand, Redux Toolkit, React Hook Form + Zod, REST, GraphQL, WebSockets, JWT, Playwright, Postman, Swagger.
-AI tools: OpenAI API, n8n, Claude Code, GitHub Copilot.
+### 🤖 AI & automation
 
-### Projects
+<p>
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
+</p>
 
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [**Slotly**](https://github.com/NKobryn/slotly) 🚧 | Booking app: masters publish services and hours, clients book free slots. JWT auth with roles, bcrypt, zod validation, unit and e2e tests | Next.js, NestJS, PostgreSQL, Prisma, Docker, GitHub Actions |
-| [**CareerFlow**](https://github.com/NKobryn/careerflow) | Job application management system | React, TypeScript, Node.js, Express, PostgreSQL |
-| [**Job Hunter**](https://github.com/NKobryn/job-hunter-n8n) | Collects jobs from Djinni and DOU every morning, scores them with an LLM, saves to Google Sheets and sends a Telegram digest | n8n, OpenAI API, Docker |
-| [**Restaurant Orders**](https://github.com/NKobryn/restaurant-orders) | REST service for menu and orders with layered architecture, migrations, Docker image and CI | Python, FastAPI, SQLAlchemy, Alembic, pytest |
-| [**Lab Tracker**](https://github.com/NKobryn/lab-tracker) | Web app and CLI to track university labs, deadlines and progress | Python, FastAPI, MongoDB, JavaScript |
+### 🐍 Contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NKobryn/NKobryn/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/NKobryn/NKobryn/output/snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/NKobryn/NKobryn/output/snake.svg" />
+</picture>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2CB67D,100:7F5AF0&height=110&section=footer" width="100%" alt="" />
