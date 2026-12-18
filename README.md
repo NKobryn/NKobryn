@@ -1,26 +1,26 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=Natalia%20Kobryn&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer&descSize=20&descAlignY=56&animation=fadeIn" width="100%" alt="Natalia Kobryn — Full Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=Natalia%20Kobryn&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer&descSize=20&descAlignY=56&animation=fadeIn" width="100%" alt="Natalia Kobryn, Full Stack Developer" />
 
 <a href="https://github.com/NKobryn">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=560&lines=TypeScript+from+database+to+UI;React+%C2%B7+Next.js+%C2%B7+NestJS+%C2%B7+PostgreSQL;Software+Engineering+student+%40+LNU;AI+features+%26+automation+as+a+bonus" alt="Typing intro" />
 </a>
 
 <p>
-  <img src="https://img.shields.io/badge/📍_Lviv,_Ukraine-1f2937?style=for-the-badge" alt="Lviv, Ukraine" />
+  <img src="https://img.shields.io/badge/Lviv,_Ukraine-1f2937?style=for-the-badge" alt="Lviv, Ukraine" />
 </p>
 
 </div>
 
-### 👩‍💻 About me
+### About me
 
-I'm a Full Stack Developer working mainly with TypeScript, from the database to the user interface. I'm a third-year Software Engineering student at Ivan Franko National University of Lviv and completed a 6-month internship at SoftServe.
+I'm a full stack developer and a third-year Software Engineering student at Ivan Franko National University of Lviv. I also did a six-month internship at SoftServe.
 
-- 🧩 I enjoy building complete features: clean REST APIs, responsive UI, tests and deployment
-- 📐 Growing in system design and backend architecture
-- 🤖 Bonus: I add AI features to apps with LLM APIs and build workflow automations with n8n
+I mostly write TypeScript: React and Next.js on the frontend, NestJS and PostgreSQL on the backend. I like owning a feature from start to finish, from the database schema and API to the UI and tests. Right now I'm digging deeper into system design and backend architecture.
 
-### 🛠️ Tech stack
+Outside regular web development I work with LLM APIs and n8n. For example, I built a bot that checks job boards every morning and sends me the best matches.
+
+### Tech stack
 
 <table>
   <tr>
@@ -58,7 +58,7 @@ I'm a Full Stack Developer working mainly with TypeScript, from the database to 
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger" />
 </p>
 
-### 🤖 AI & automation
+### AI & automation
 
 <p>
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API" />
@@ -66,7 +66,7 @@ I'm a Full Stack Developer working mainly with TypeScript, from the database to 
   <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude Code" />
 </p>
 
-### 🐍 Contributions
+### Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NKobryn/NKobryn/output/snake-dark.svg" />
