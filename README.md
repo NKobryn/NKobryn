@@ -8,7 +8,6 @@
 
 <p>
   <img src="https://img.shields.io/badge/📍_Lviv,_Ukraine-1f2937?style=for-the-badge" alt="Lviv, Ukraine" />
-  <img src="https://img.shields.io/badge/Open_to_work-2CB67D?style=for-the-badge" alt="Open to work" />
 </p>
 
 </div>
