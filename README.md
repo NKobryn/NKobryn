@@ -8,6 +8,7 @@
 
 <p>
   <img src="https://img.shields.io/badge/Lviv,_Ukraine-1f2937?style=for-the-badge" alt="Lviv, Ukraine" />
+  <a href="https://www.linkedin.com/in/natali-kobryn-151612353/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 </p>
 
 </div>
