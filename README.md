@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=Natalia%20Kobryn&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer&descSize=20&descAlignY=56&animation=fadeIn" width="100%" alt="Natalia Kobryn, Full Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7F5AF0,100:2CB67D&height=200&section=header&text=Natali%20Kobryn&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Full%20Stack%20Developer&descSize=20&descAlignY=56&animation=fadeIn" width="100%" alt="Natali Kobryn, Full Stack Developer" />
 
 <a href="https://github.com/NKobryn">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=800&color=7F5AF0&center=true&vCenter=true&width=560&lines=TypeScript+from+database+to+UI;React+%C2%B7+Next.js+%C2%B7+NestJS+%C2%B7+PostgreSQL;Software+Engineering+student+%40+LNU;AI+features+%26+automation+as+a+bonus" alt="Typing intro" />
