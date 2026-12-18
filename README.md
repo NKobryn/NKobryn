@@ -14,15 +14,11 @@
 
 ### 👩‍💻 About me
 
-```ts
-const natalia = {
-  role: "Full Stack Developer",
-  education: "Software Engineering, Ivan Franko National University of Lviv (3rd year)",
-  experience: ["SoftServe — 6-month internship"],
-  focus: ["clean REST APIs", "responsive UI", "testing", "system design"],
-  bonus: ["AI features with LLM APIs", "workflow automation with n8n"],
-};
-```
+I'm a Full Stack Developer working mainly with TypeScript, from the database to the user interface. I'm a third-year Software Engineering student at Ivan Franko National University of Lviv and completed a 6-month internship at SoftServe.
+
+- 🧩 I enjoy building complete features: clean REST APIs, responsive UI, tests and deployment
+- 📐 Growing in system design and backend architecture
+- 🤖 Bonus: I add AI features to apps with LLM APIs and build workflow automations with n8n
 
 ### 🛠️ Tech stack
 
