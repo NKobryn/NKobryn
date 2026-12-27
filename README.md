@@ -11,7 +11,7 @@
 
 ### About me
 
-I'm a full stack developer and a third-year Software Engineering student at Ivan Franko National University of Lviv. I also did a six-month internship at SoftServe.
+I'm a full stack developer and a third-year Software Engineering student at Ivan Franko National University of Lviv. I also did a four-month internship at SoftServe.
 
 I mostly write TypeScript: React and Next.js on the frontend, NestJS and PostgreSQL on the backend. I like owning a feature from start to finish, from the database schema and API to the UI and tests. Right now I'm digging deeper into system design and backend architecture.
 
